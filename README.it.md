@@ -8,6 +8,8 @@
 [![Versione](https://img.shields.io/badge/versione-0.2.4-orange)](custom_components/we_eat/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇬🇧 [Read in English](README.md)
 
 Fotografa il foglio che ti ha dato il dietologo, oppure incollane il testo, e un LLM lo trasforma in

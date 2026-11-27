@@ -8,6 +8,8 @@
 [![Version](https://img.shields.io/badge/version-0.2.4-orange)](custom_components/we_eat/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 Photograph the sheet your dietitian gave you, or paste its text, and an LLM turns it into a
