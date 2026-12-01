@@ -3,7 +3,7 @@
 **Il piano settimanale del dietologo dentro Home Assistant, e un diario che conta le calorie di quello che mangi davvero.**
 
 [![Validate](https://github.com/iAlias/HomeAssistantWeEat/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/HomeAssistantWeEat/actions/workflows/validate.yml)
-[![HACS](https://img.shields.io/badge/HACS-Custom-41bdf5)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.11%2B-41bdf5)](https://www.home-assistant.io/)
 [![Versione](https://img.shields.io/badge/versione-0.2.5-orange)](custom_components/we_eat/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
@@ -59,21 +59,22 @@ registri semplicemente scrivendolo ("due fette di pizza").
 ## Requisiti
 
 - Home Assistant **2024.11.0** o successivo
-- [HACS](https://hacs.xyz/) (facoltativo, per gli aggiornamenti con un clic) oppure installazione manuale
+- Marketplace di Home Assistant (aggiornamenti con un clic) oppure installazione manuale
 - Una chiave API di OpenAI, Google Gemini, Anthropic o DeepSeek — **facoltativa**, vedi la tabella sotto
 
 ---
 
 ## Installazione
 
-### Con HACS (consigliato)
+### Dal Marketplace di Home Assistant (consigliato)
 
-L'integrazione non è nello store predefinito di HACS: aggiungila come repository personalizzato.
+1. Apri **Impostazioni → Marketplace**.
+2. Scegli **Add from link** in alto a destra.
+3. Incolla `https://github.com/iAlias/HomeAssistantWeEat` e premi **Add** (tipo **Integration**, se richiesto).
+4. Apri **We Eat**, premi **Installa** e riavvia se richiesto.
+5. **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → We Eat**
 
-1. HACS → Integrazioni → menu ⋮ → **Repository personalizzati**
-2. Aggiungi `https://github.com/iAlias/HomeAssistantWeEat` con categoria **Integration**
-3. Installa e riavvia Home Assistant
-4. **Impostazioni → Dispositivi e servizi → Aggiungi integrazione → We Eat**
+Con Home Assistant 2026.10 o precedenti si usa HACS: **Repository personalizzati**, categoria **Integration**.
 
 ### A mano
 

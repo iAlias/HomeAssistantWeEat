@@ -3,7 +3,7 @@
 **Your dietitian's weekly plan inside Home Assistant, and a diary that counts the calories of what you actually eat.**
 
 [![Validate](https://github.com/iAlias/HomeAssistantWeEat/actions/workflows/validate.yml/badge.svg)](https://github.com/iAlias/HomeAssistantWeEat/actions/workflows/validate.yml)
-[![HACS](https://img.shields.io/badge/HACS-Custom-41bdf5)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.11%2B-41bdf5)](https://www.home-assistant.io/)
 [![Version](https://img.shields.io/badge/version-0.2.5-orange)](custom_components/we_eat/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -58,21 +58,22 @@ by simply typing it ("two slices of pizza").
 ## Requirements
 
 - Home Assistant **2024.11.0** or newer
-- [HACS](https://hacs.xyz/) (optional, for one-click updates) or manual installation
+- Home Assistant Marketplace (one-click updates) or manual installation
 - An API key from OpenAI, Google Gemini, Anthropic or DeepSeek — **optional**, see the table below
 
 ---
 
 ## Installation
 
-### Via HACS (recommended)
+### From the Home Assistant Marketplace (recommended)
 
-This integration is not in the HACS default store; add it as a custom repository:
+1. Open **Settings → Marketplace**.
+2. Select **Add from link** in the upper-right corner.
+3. Paste `https://github.com/iAlias/HomeAssistantWeEat` and select **Add** (type **Integration**, if asked).
+4. Open **We Eat**, select **Install** and restart if asked.
+5. **Settings → Devices & services → Add integration → We Eat**
 
-1. HACS → Integrations → ⋮ menu → **Custom repositories**
-2. Add `https://github.com/iAlias/HomeAssistantWeEat` with category **Integration**
-3. Install it, then restart Home Assistant
-4. **Settings → Devices & services → Add integration → We Eat**
+On Home Assistant 2026.10 or older, use HACS instead: **Custom repositories**, category **Integration**.
 
 ### Manually
 
